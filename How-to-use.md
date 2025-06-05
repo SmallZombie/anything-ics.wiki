@@ -29,3 +29,11 @@ Below are methods for adding common software.
 2. On the left, under "Other Calendars" -> Click the plus icon
 3. Add by URL
 4. Add and you're done
+
+# icsx5
+If your system's built-in calendar doesn't support subscribing to online calendars, you can try using an app like [icsx5](https://icsx5.bitfire.at/) to achieve the same result.
+[Download from F-Droid](https://f-droid.org/app/at.bitfire.icsdroid)
+
+1. Tap the add button in the bottom right corner
+2. Enter the URL
+3. Keep tapping "Next" and finish to add it
